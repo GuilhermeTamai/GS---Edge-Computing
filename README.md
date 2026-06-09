@@ -1,4 +1,4 @@
-# Video do arduino funcionando no youtube: https://youtube.com/shorts/5eZDwtsWURg?feature=share
+Vídeo do arduíno funcionando no youtube: https://youtube.com/shorts/5eZDwtsWURg?feature=share
 
 ## Integrantes
 
@@ -9,6 +9,7 @@
 | Vitor Komura de Freitas | RM563694 |
 
 ---
+# Transmissão de Mensagem com Laser e LDR
 
 ## Sobre o projeto
 

@@ -1,4 +1,4 @@
-# Video do arduino funcionando no youtube: 
+# Video do arduino funcionando no youtube: https://youtube.com/shorts/5eZDwtsWURg?feature=share
 
 ## Integrantes
 
